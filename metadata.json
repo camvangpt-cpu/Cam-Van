@@ -1,0 +1,6 @@
+{
+  "name": "Teaching Scheduler and Visual Analyzer",
+  "description": "Ứng dụng phân công lịch dạy và trực quan hóa phân tích dành cho Trưởng bộ môn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
